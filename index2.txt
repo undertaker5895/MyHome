@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Communication Board</title>
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow1"></div>
+  <div class="bg-glow glow2"></div>
+  <div class="scanline"></div>
+
+  <a href="index.html" class="esc-btn">ESC</a>
+
+  <main class="board-page">
+    <section class="board-wrap">
+      <h1 class="board-title">COMMUNICATION BOARD</h1>
+
+      <form id="postForm" class="post-form">
+        <input type="text" id="nameInput" placeholder="이름" maxlength="30" required />
+        <input type="email" id="emailInput" placeholder="이메일" maxlength="60" required />
+        <textarea id="contentInput" placeholder="내용 입력. 질문, 요청, 의견 등을 자유롭게 작성하세요." maxlength="300" required></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="submit-btn">등록</button>
+          <button type="button" class="clear-btn" id="clearFormBtn">초기화</button>
+        </div>
+      </form>
+
+      <p class="board-note">익명 등록은 할 수 없습니다.</p>
+
+      <section class="list-section">
+        <h2 class="list-title">POST LIST</h2>
+        <div id="postList" class="post-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script2.js"></script>
+</body>
+</html>

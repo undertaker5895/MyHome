@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cyberpunk Portfolio | SKcareers</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="bg-glow glow1"></div>
+  <div class="bg-glow glow2"></div>
+  <div class="scanline"></div>
+
+  <nav class="topbar">
+    <a href="#" class="logo">SK<span>CAREERS</span></a>
+
+    <ul class="menu">
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#job">JOB FIT</a></li>
+      <li><a href="#spec">SPEC</a></li>
+      <li><a href="#contact">CONTACT</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="hero">
+    <div class="warp-tunnel" id="warpTunnel"></div>
+    <div class="hero-vignette"></div>
+
+    <div class="hero-inner">
+      <p class="tag">CYBERPUNK PORTFOLIO</p>
+      <h1>
+        Semiconductor<br />
+        Equipment <span>Operation</span>
+      </h1>
+      <p class="hero-desc">
+        반도체 장비 Operation을 통한 제조 및 제조지원,
+        품질 관련 시험 및 불량 요인 검사,
+        생산실적 분석 및 개선 역량을 준비한 지원자 포트폴리오
+      </p>
+
+      <div class="hero-buttons">
+        <a href="index2.html" class="btn neon">ENTER</a>
+        <a href="#contact" class="btn outline">CONTACT</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="panel">
+      <div class="panel-title">01 / ABOUT ME</div>
+      <div class="panel-content">
+        <h2>반도체 현장에 빠르게 적응하는 실무형 인재</h2>
+        <p>
+          현재 동양미래대학교 로봇소프트웨어학과에 재학 중이며,
+          전자·전기·제어에 대한 기반을 바탕으로
+          반도체 장비 운용과 제조 공정 이해를 넓혀가고 있습니다.
+        </p>
+        <p>
+          동양미래대학교 부트캠프 사업을 통해 반도체 관련 수업을
+          심화과정까지 이수하며 장비, 공정, 품질, 생산성 개선에 대한
+          실무 감각을 키웠습니다.
+        </p>
+      </div>
+    </section>
+
+    <section id="job" class="panel two-col">
+      <div class="panel-title">02 / JOB FIT</div>
+
+      <img
+        src="KakaoTalk_20260416_014839365.jpg"
+        alt="전자기기기능사 자격증"
+        class="job-main-img"
+      />
+
+      <div class="card">
+        <h3>직무 이해</h3>
+        <ul>
+          <li>반도체 장비 Operation을 통한 제조 및 제조지원</li>
+          <li>품질 관련 시험 수행 및 불량 요인 검사</li>
+          <li>지수 향상을 위한 생산실적 분석 및 개선</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>내 강점</h3>
+        <ul>
+          <li>전자·제어 계열 기반으로 장비 동작 원리 이해 가능</li>
+          <li>문제 발생 시 원인 분석 중심으로 접근하는 습관</li>
+          <li>현장 데이터와 결과를 비교하며 개선점을 찾는 태도</li>
+          <li>지속적인 학습을 통해 실무 적응 속도를 높일 준비</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="spec" class="panel spec-panel">
+      <div class="panel-title">03 / SPEC</div>
+
+      <div class="spec-map-shell">
+        <div class="spec-map-head">
+          <h3>SPEC MIND MAP</h3>
+          <p>드래그: 이동 · 휠: 확대/축소 · 더블클릭: 원위치 · SPEC/가지 클릭: 펼치기</p>
+        </div>
+
+        <div class="spec-map-viewport" id="specMapViewport">
+          <svg id="specMindmap"></svg>
+        </div>
+      </div>
+
+      <div class="spec-info two-col">
+        <div class="card">
+          <h3>학력 및 전공</h3>
+          <p><strong>동양미래대학교</strong></p>
+          <p>로봇소프트웨어학과 재학생</p>
+          <div class="mini-line"></div>
+          <h3>교육 이수</h3>
+          <p>동양미래대학교 부트캠프 반도체 과정</p>
+          <p>심화과정 이수</p>
+        </div>
+
+        <div class="card">
+          <h3>자격 및 역량</h3>
+          <p><strong>전자기기기능사</strong></p>
+          <ul>
+            <li>전자 회로 및 장비 이해 기반</li>
+            <li>기초 점검 및 구조 파악 능력</li>
+            <li>장비 운용 직무와 연계 가능한 전공 지식</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title">04 / WHY SKCAREERS</div>
+      <div class="panel-content">
+        <h2>왜 이 직무에 적합한가</h2>
+        <p>
+          저는 로봇소프트웨어학과에서 배운 전자·제어 기반 지식과
+          반도체 심화 교육 경험을 바탕으로,
+          장비 운용과 제조지원 업무에 필요한 이해도를 갖추고 있습니다.
+        </p>
+        <p>
+          또한 품질시험과 불량요인 검토, 생산실적 분석처럼
+          현장에서 반복적으로 확인하고 개선하는 업무에
+          성실함과 분석적인 태도로 기여하고 싶습니다.
+        </p>
+      </div>
+    </section>
+
+    <section id="contact" class="panel contact-panel">
+      <div class="panel-title">05 / CONTACT</div>
+      <div class="panel-content">
+        <h2>READY FOR NEXT STEP</h2>
+        <p>
+          반도체 제조 현장에서 배우고 성장하며,
+          장비 Operation과 품질 개선에 기여하는 인재가 되겠습니다.
+        </p>
+        <button class="btn neon" onclick="goToSK()">SK careers</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 CYBERPUNK PORTFOLIO / SKCAREERS POSITION MATCH</p>
+  </footer>
+
+  <script>
+    function goToSK() {
+      window.location.href = "https://www.skcareers.com/";
+    }
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
